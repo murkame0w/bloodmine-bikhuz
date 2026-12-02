@@ -1054,10 +1054,12 @@ h4 {
 
     /* Учитываем боковые отступы общего контейнера на страницах статей */
     .article-page.wrap {
-        width: calc(100% - 32px);
-        max-width: 850px;
+        width: calc(100vw - 32px) !important;
+        max-width: 850px !important;
+        min-width: 0 !important;
         margin-left: auto;
         margin-right: auto;
+        box-sizing: border-box;
     }
 
     .article-page .article-cover,
