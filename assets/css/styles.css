@@ -1093,65 +1093,6 @@ h4 {
         text-align: center;
     }
 
-    /* Сохраняем пропорции изображений на мобильных устройствах */
-    .news-card img {
-        display: block;
-        width: 100%;
-        height: auto;
-        aspect-ratio: 1000 / 620;
-        object-fit: cover;
-    }
-
-    .reward-card img {
-        display: block;
-        width: min(160px, 100%);
-        height: auto;
-        aspect-ratio: 1 / 1;
-        object-fit: contain;
-    }
-
-    .reward-banner img {
-        width: min(140px, 100%);
-        height: auto;
-        object-fit: contain;
-    }
-
-    .article-cover,
-    .article-body img,
-    .news-wide > img {
-        display: block;
-        height: auto;
-        object-fit: contain;
-    }
-
-    /* Делаем ссылку «Подробнее» аккуратной кнопкой */
-    .news-copy {
-        padding: 16px;
-    }
-
-    .news-copy h4 {
-        margin: 8px 0;
-        line-height: 1.35;
-    }
-
-    .news-copy p {
-        margin: 8px 0 14px;
-        line-height: 1.6;
-    }
-
-    .news-copy a {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        padding: 9px 16px;
-        margin-top: 4px;
-        border-radius: 7px;
-        background: linear-gradient(90deg, #f04b12, #ffad08);
-        color: #fff5e8;
-        font-size: 12px;
-        text-decoration: none;
-    }
-
     img,
     video,
     iframe {
