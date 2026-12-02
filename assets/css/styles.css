@@ -1188,3 +1188,11 @@ button:focus-visible,
     border-radius: 5px;
     font: inherit;
 }
+
+.product-row {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100%;
+    font-family: inherit;
+    text-align: left;
+}
