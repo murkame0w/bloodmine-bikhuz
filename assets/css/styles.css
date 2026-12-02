@@ -1153,6 +1153,7 @@ button:focus-visible,
 
 .tab {
     color: #8a7464;
+    background: transparent;
 }
 
 .tab.active {
