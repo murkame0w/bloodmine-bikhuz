@@ -2,6 +2,11 @@
     box-sizing: border-box;
 }
 
+/* Все изображения сохраняют исходные пропорции */
+img {
+    height: auto;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -624,7 +629,7 @@ h4 {
 
 .guide-player {
     width: 250px;
-    height: 375px;
+    height: auto;
     margin-top: 35px;
 }
 
