@@ -1130,3 +1130,61 @@ h4 {
 img:not(.hero-back):not(.hero-front) {
     height: auto !important;
 }
+
+
+/* Проблема 15: управление с клавиатуры и заметный фокус */
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+    outline: 3px solid #fff3a6;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 5px #7b3100;
+    position: relative;
+    z-index: 2;
+}
+
+.tab,
+.term-option {
+    font-family: inherit;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.tab {
+    color: #8a7464;
+}
+
+.tab.active {
+    color: #fff;
+}
+
+.term-option {
+    padding: 7px 10px;
+    border-radius: 5px;
+    color: #826953;
+    font-size: 10px;
+}
+
+.term-option.selected {
+    background: #ef780a;
+    color: #fff;
+}
+
+.rule-heading {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    text-align: left;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.modal-close {
+    border: 0;
+    background: transparent;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font: inherit;
+}
