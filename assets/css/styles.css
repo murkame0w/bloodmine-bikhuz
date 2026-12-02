@@ -1052,6 +1052,25 @@ h4 {
         padding: 20px 0;
     }
 
+    /* Учитываем боковые отступы общего контейнера на страницах статей */
+    .article-page.wrap {
+        width: calc(100% - 32px);
+        max-width: 850px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .article-page .article-cover,
+    .article-page .article-body,
+    .article-page .article-body img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .article-page .article-body {
+        width: 100%;
+    }
+
     .article-page h2 {
         font-size: 30px;
         overflow-wrap: anywhere;
