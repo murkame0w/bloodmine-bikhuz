@@ -29,10 +29,10 @@
     <div class="shop-section wrap" id="shop">
       <div class="section-title"><span class="pill">Донат-магазин</span><h2>Выбери категорию</h2><p>Добавь ярких красок в свое приключение</p></div>
       <div class="store">
-        <div class="tabs"><div class="tab active" data-category="ranks" onclick="setCategory('ranks')">Привилегии</div><div class="tab" data-category="cases" onclick="setCategory('cases')">Кейсы</div><div class="tab" data-category="shards" onclick="setCategory('shards')">Осколки</div><div class="tab" data-category="other" onclick="setCategory('other')">Разное</div></div>
+        <div class="tabs"><button type="button" class="tab active" data-category="ranks" aria-pressed="true" onclick="setCategory('ranks')">Привилегии</button><button type="button" class="tab" data-category="cases" aria-pressed="false" onclick="setCategory('cases')">Кейсы</button><button type="button" class="tab" data-category="shards" aria-pressed="false" onclick="setCategory('shards')">Осколки</button><button type="button" class="tab" data-category="other" aria-pressed="false" onclick="setCategory('other')">Разное</button></div>
         <div class="store-body"><div class="store-preview"><h4 id="preview-name">Маркиз</h4><img id="preview-image" src="assets/images/optimized/player.webp" alt="Выбранный товар" width="1446" height="2240"></div>
           <div class="product-column"><div class="column-heading">Выбрать товар</div><div id="product-list"></div></div>
-          <div class="description-column"><div class="column-heading secondary">Описание товара</div><h4 id="product-name">Маркиз</h4><div id="product-description"></div><div class="term-label">Срок действия</div><div class="terms"><span class="selected" onclick="setTerm(this,'На месяц')">На месяц</span><span onclick="setTerm(this,'Навсегда')">Навсегда</span></div><button id="choose-product" class="orange" onclick="selectProduct()">Выбрать за 39 ₽</button><p class="fineprint">Посмотреть описание выбранного набора</p></div>
+          <div class="description-column"><div class="column-heading secondary">Описание товара</div><h4 id="product-name">Маркиз</h4><div id="product-description"></div><div class="term-label">Срок действия</div><div class="terms"><button type="button" class="term-option selected" aria-pressed="true" onclick="setTerm(this,'На месяц')">На месяц</button><button type="button" class="term-option" aria-pressed="false" onclick="setTerm(this,'Навсегда')">Навсегда</button></div><button id="choose-product" class="orange" onclick="selectProduct()">Выбрать за 39 ₽</button><p class="fineprint">Посмотреть описание выбранного набора</p></div>
         </div>
       </div>
     </div>
@@ -48,7 +48,7 @@
       <p>BloodMine — демонстрационный макет. Подключение к серверу и оплата недоступны.</p>
       <p>Не является официальным продуктом Minecraft. Не одобрено Mojang или Microsoft и не связано с ними.</p></div>
     </div>
-    <div class="overlay" id="dialog"><div class="modal"><div class="modal-close" onclick="closeDialog()">×</div><div class="pill">BloodMine</div><h2 id="dialog-title">Информация</h2><p id="dialog-text"></p><button class="orange" onclick="closeDialog()">Понятно</button></div></div>
+    <div class="overlay" id="dialog"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabindex="-1"><button type="button" class="modal-close" aria-label="Закрыть окно" onclick="closeDialog()">×</button><div class="pill">BloodMine</div><h2 id="dialog-title">Информация</h2><p id="dialog-text"></p><button class="orange" onclick="closeDialog()">Понятно</button></div></div>
     <div class="toast" id="toast"></div>
     <script src="assets/js/app.js"></script><script src="assets/js/effects.js"></script>
 </body>
