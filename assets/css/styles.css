@@ -1104,3 +1104,8 @@ h4 {
         max-width: 100%;
     }
 }
+
+/* Принудительно сохраняем пропорции всех обычных изображений */
+img:not(.hero-back):not(.hero-front) {
+    height: auto !important;
+}
